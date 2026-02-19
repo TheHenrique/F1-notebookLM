@@ -1,0 +1,60 @@
+P: 
+Quais são as principais mudanças técnicas nos carros de 2026?
+
+R: 
+A maior revolução técnica da Fórmula 1 para 2026 foca em **carros menores e mais leves**, aliados a uma **unidade de potência com maior dependência elétrica e combustíveis sustentáveis**.
+
+Aqui estão os pilares principais dessas mudanças técnicas:
+
+### 1. Unidade de Potência e Combustível
+*   **Adeus ao MGU-H:** O componente que recuperava calor do turbo foi removido para reduzir custos e complexidade, facilitando a entrada de novos fabricantes.
+*   **Divisão de Energia 50/50:** Enquanto o motor a combustão interna (ICE) terá sua potência reduzida para cerca de 400 kW, o sistema elétrico (MGU-K) triplicará sua entrega para 350 kW (aprox. 470 bhp), resultando em um equilíbrio de quase 50% para cada fonte.
+*   **Combustível 100% Sustentável:** Os carros utilizarão combustíveis sintéticos avançados capturados da atmosfera ou de biomassa, visando a neutralidade de carbono.
+
+### 2. Aerodinâmica Ativa e o Fim do DRS Tradicional
+*   **Asas Dianteira e Traseira Móveis:** O DRS como conhecemos acaba, sendo substituído por um sistema de aerodinâmica ativa que atua em ambas as asas para manter o equilíbrio do carro.
+*   **Z-Mode e X-Mode:** Os pilotos alternarão entre o **Z-Mode** (configuração de alta carga para curvas) e o **X-Mode** (configuração de baixo arrasto para máximas velocidades em retas).
+*   **Manual Override (Modo Ultrapassagem):** Substituindo a vantagem aerodinâmica do DRS, o novo sistema de ultrapassagem fornecerá um impulso extra de energia elétrica (+0.5 MJ) para o piloto perseguidor que estiver a menos de um segundo do carro à frente.
+
+### 3. O Conceito de "Carro Ágil" (Nimble Car)
+*   **Dimensões Reduzidas:** O entre-eixos foi encurtado em 200 mm (para 3400 mm) e a largura total do carro caiu 100 mm (para 1900 mm).
+*   **Mais Leve:** O peso mínimo foi reduzido em 30 kg, fixando-se em 768 kg, visando maior agilidade e resposta nas mudanças de direção.
+*   **Pneus e Assoalho:** Os pneus Pirelli serão mais estreitos (redução de 25 mm na frente e 30 mm atrás) e o assoalho terá menos efeito solo para mitigar problemas como o "porpoising".
+
+### 4. Avanços em Segurança
+*   **Estrutura de Impacto de Dois Estágios:** O bico do carro foi redesenhado para que a estrutura permaneça fixa à célula de sobrevivência mesmo após um impacto inicial forte, protegendo o piloto em colisões secundárias.
+*   **Roll Hoop Fortalecido:** O aro de proteção agora deve suportar cargas de 20G (um aumento de 25% em relação aos padrões anteriores).
+*   **Luzes de Segurança ERS:** Novas luzes laterais indicarão o status de segurança do sistema de recuperação de energia quando o carro parar, informando aos fiscais se é seguro tocar no veículo.
+
+Essas mudanças prometem redefinir o equilíbrio de forças no grid e colocar mais estratégia nas mãos dos pilotos. Qual dessas novidades você acredita que será o maior desafio para as equipes: atingir o novo peso mínimo ou gerenciar a entrega de energia 50% elétrica?
+
+
+P:
+Como ficou definido os limites do sidepods
+
+R:
+Os limites e as regras para o design dos **sidepods** (pontões laterais) nos carros de 2026 são definidos principalmente por um **Volume de Referência específico (RV-SIDEPOD)** e por restrições de proximidade com o assoalho.
+
+Aqui estão os detalhes técnicos de como esses limites foram estabelecidos:
+
+### 1. Volume de Referência (RV-SIDEPOD)
+Toda a carroceria do sidepod deve estar contida dentro de um volume virtual definido matematicamente no regulamento. A construção deste volume segue estas coordenadas:
+*   **Base (Plano Z=50):** O volume começa 50 mm acima do plano de referência e é definido por um polígono com os seguintes vértices sequenciais em relação à face anterior da roda dianteira (XF) e à linha central (Y):
+    *   [XF=900, Y=0]
+    *   [XF=900, Y=275]
+    *   [XF=1200, Y=715]
+    *   [XF=1300, Y=715]
+    *   [XF=1300, Y=0].
+*   **Altura:** Este polígono é extrudado verticalmente no eixo Z até a altura de **600 mm**.
+
+### 2. Restrições de Posicionamento e Superfície
+*   **Distância do Assoalho:** O sidepod deve, em sua totalidade, estar a mais de **50 mm de distância do assoalho** (Floor Board).
+*   **Curvatura:** As superfícies aerodinâmicas do sidepod não podem ter raios de curvatura menores que **50 mm para direções convexas** e **100 mm para direções côncavas** (exceto em regiões próximas à entrada de ar).
+*   **Simetria:** Assim como o restante da carroceria, os sidepods devem ser nominalmente simétricos em relação à linha central do carro.
+
+### 3. Tendências de Design e Resfriamento
+Observações técnicas durante os testes e shakedowns de 2026 indicam que as equipes estão explorando esses limites de formas inovadoras:
+*   **Zero Pods:** Algumas equipes, como a Audi, apresentaram conceitos onde os sidepods tradicionais "desapareceram", sendo substituídos por designs extremamente estreitos (estilo *zero pods*).
+*   **Resfriamento na Linha Central:** Há uma tendência de realocar radiadores e trocadores de calor dos sidepods para o centro do carro (em cima do motor), o que permite sidepods menores, mas eleva o centro de gravidade do veículo.
+
+Essas regras visam simplificar a aerodinâmica lateral para reduzir o "ar sujo" (outwashing) e permitir que os carros corram mais próximos uns dos outros.
